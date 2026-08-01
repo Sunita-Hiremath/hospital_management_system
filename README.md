@@ -18,10 +18,15 @@ Create, Read, Update, and Delete (CRUD) patient records using Flask, SQLAlchemy,
 
 ## Project Structure
 hospital_app/
+
 │── app.py
+
 │── instance/
+
 │ └── example.db
+
 └── templates/
+
 └── index.html
 
 
