@@ -23,3 +23,6 @@ hospital_app/
 │ └── example.db
 └── templates/
 └── index.html
+
+
+click here tu get website:https://hospital-management-system-1-e3je.onrender.com
